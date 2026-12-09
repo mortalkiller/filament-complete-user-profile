@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   docs:
-    uses: mortalkiller/filament-package-template/.github/workflows/reusable-docs.yml@71989a3b25939d988a647e7fa19f26b58fdf4d3f
+    uses: mortalkiller/filament-package-template/.github/workflows/reusable-docs.yml@92258e4e75cfab775c4d8f1453d68093be029303
     with:
       artifact-name: filament-complete-user-profile-docs
       node-version: '22.23.4'
