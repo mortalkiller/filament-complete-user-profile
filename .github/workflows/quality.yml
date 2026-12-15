@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   quality:
-    uses: mortalkiller/filament-package-template/.github/workflows/reusable-quality.yml@92258e4e75cfab775c4d8f1453d68093be029303
+    uses: mortalkiller/filament-package-template/.github/workflows/reusable-quality.yml@4341d966cab92d069f8838f18282fe3684699a47
     with:
       php-version: '8.4'
       static-analysis: true
