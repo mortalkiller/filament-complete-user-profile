@@ -13,7 +13,7 @@
   },
   "dependencies": {
     "@astrojs/starlight": "0.43.3",
-    "astro": "7.5.2"
+    "astro": "7.5.3"
   },
   "overrides": {
     "@astrojs/prism": "4.1.0"
